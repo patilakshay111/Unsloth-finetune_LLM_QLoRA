@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+outputs/
+Akshay-004-3B/
+Akshay-004-3B-GGUF/
+*.gguf
+wandb/
+.ipynb_checkpoints/
