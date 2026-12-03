@@ -68,4 +68,7 @@ All paths, model names, LoRA settings and training arguments live in `config.py`
 
 Training Loss Decreasing:
 <img width="1919" height="822" alt="image" src="https://github.com/user-attachments/assets/ad7c3cec-e684-4579-95f7-150c52acd7ed" />
+Model saved
+<img width="1919" height="784" alt="image" src="https://github.com/user-attachments/assets/e6cde184-b940-4f48-bcab-9095bf030ffd" />
+
 
