@@ -1,4 +1,4 @@
-# Fine-tuning Llama 3.2 3B with Unsloth
+# Fine-tuning Llama 3.2 3B with Unsloth 
 
 Fine-tune `unsloth/Llama-3.2-3B-Instruct` on the
 [ServiceNow-AI/R1-Distill-SFT](https://huggingface.co/datasets/ServiceNow-AI/R1-Distill-SFT)
@@ -67,10 +67,15 @@ your PATH and a `Modelfile` inside the GGUF output directory.
 All paths, model names, LoRA settings and training arguments live in `config.py`.
 
 # Training Loss Decreasing:
+
 <img width="1919" height="822" alt="image" src="https://github.com/user-attachments/assets/ad7c3cec-e684-4579-95f7-150c52acd7ed" />
+
 # Model saved
+
 <img width="1919" height="784" alt="image" src="https://github.com/user-attachments/assets/e6cde184-b940-4f48-bcab-9095bf030ffd" />
+
 # Working as Expected
+
 <img width="1905" height="713" alt="image" src="https://github.com/user-attachments/assets/f0d57da8-2090-490f-b587-a9f4d2d24e91" />
 
 
