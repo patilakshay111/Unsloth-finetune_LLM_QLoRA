@@ -66,9 +66,11 @@ your PATH and a `Modelfile` inside the GGUF output directory.
 
 All paths, model names, LoRA settings and training arguments live in `config.py`.
 
-Training Loss Decreasing:
+# Training Loss Decreasing:
 <img width="1919" height="822" alt="image" src="https://github.com/user-attachments/assets/ad7c3cec-e684-4579-95f7-150c52acd7ed" />
-Model saved
+# Model saved
 <img width="1919" height="784" alt="image" src="https://github.com/user-attachments/assets/e6cde184-b940-4f48-bcab-9095bf030ffd" />
+# Working as Expected
+<img width="1905" height="713" alt="image" src="https://github.com/user-attachments/assets/f0d57da8-2090-490f-b587-a9f4d2d24e91" />
 
 
