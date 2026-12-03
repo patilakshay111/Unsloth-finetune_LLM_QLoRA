@@ -17,7 +17,7 @@ R1_PROMPT = """You are a reflective assistant engaging in thorough, iterative re
 {}
 """
 
-SYSTEM_PROMPT = """You are a reflective assistant engaging in thorough, iterative reasoning, mimicking human stream-of-consciousness thinking. Your approach emphasizes exploration, self-doubt, and continuous refinement before coming up with an answer.
+SYSTEM_PROMPT = """"You are a helpful math assistant. Solve the problem step by step and end with the final number.
 <problem>
 {}
 </problem>
@@ -69,8 +69,8 @@ class Config:
     logging_steps: int = 1
 
     # Generation -----------------------------------------------------------
-    max_new_tokens: int = 1024
-    temperature: float = 1.5
+    max_new_tokens: int = 4024
+    temperature: float = 0.1
     min_p: float = 0.1
     chat_template: str = "llama-3.1"
 
