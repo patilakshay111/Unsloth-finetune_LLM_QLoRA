@@ -65,3 +65,7 @@ instead of running the shell installer. The `--ollama` step expects `ollama` on
 your PATH and a `Modelfile` inside the GGUF output directory.
 
 All paths, model names, LoRA settings and training arguments live in `config.py`.
+
+Training Loss Decreasing:
+<img width="1919" height="822" alt="image" src="https://github.com/user-attachments/assets/ad7c3cec-e684-4579-95f7-150c52acd7ed" />
+
